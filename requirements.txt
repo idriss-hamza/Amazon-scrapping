@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+sqlalchemy
+fastapi
+uvicorn
+psycopg2-binary
+json
+pandas
+pydantic
+streamlit
